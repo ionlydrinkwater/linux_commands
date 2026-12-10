@@ -28,6 +28,7 @@ VS Code terminal on a Windows computer using Git Bash.
 2. [Read and search text](tutorials/02-reading-and-searching.md)
 3. [Create, copy, and move files](tutorials/03-working-with-files.md)
 4. [File permission basics](tutorials/04-file-permissions.md)
+5. [Processes](tutorials/05-processes.md)
 
 For accurate permission behavior in tutorial 4, use Ubuntu on WSL. Git Bash
 may not enforce Unix permissions the same way.
