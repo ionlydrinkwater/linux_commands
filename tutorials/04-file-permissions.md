@@ -53,6 +53,20 @@ ls -l greet.sh
 In `chmod u+x`, `u` means the owner and `+x` adds execute permission. The
 `./` tells the shell to run the script from the current folder.
 
+Use `g` for the file's group, `o` for others, and `a` for all three classes:
+
+```bash
+chmod g+x greet.sh   # allow the group to run it
+chmod o+x greet.sh   # allow others to run it
+chmod go+x greet.sh  # allow both the group and others to run it
+chmod a+x greet.sh   # allow the owner, group, and others to run it
+```
+
+These are alternatives; choose the command for who should be able to run the
+script. You may also see `chmod +x greet.sh`. When `who` is omitted, it uses
+the default set of users. Use `chmod a+x` to explicitly include the owner,
+group, and others.
+
 You can add and remove a permission. These commands first ensure the owner has
 write permission, then remove it:
 
