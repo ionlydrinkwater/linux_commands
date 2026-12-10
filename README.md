@@ -29,9 +29,14 @@ VS Code terminal on a Windows computer using Git Bash.
 3. [Create, copy, and move files](tutorials/03-working-with-files.md)
 4. [File permission basics](tutorials/04-file-permissions.md)
 5. [Processes](tutorials/05-processes.md)
+6. [Docker basics](tutorials/docker/README.md)
 
 For accurate permission behavior in tutorial 4, use Ubuntu on WSL. Git Bash
 may not enforce Unix permissions the same way.
+
+The Docker tutorial requires Docker Desktop to be installed and running. Use a
+VS Code terminal where the `docker` command is available, such as PowerShell
+or WSL.
 
 Each tutorial includes commands to try and a short practice task. Run them
 one at a time so you can see what each command does. Git Bash provides a
