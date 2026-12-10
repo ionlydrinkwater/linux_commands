@@ -30,6 +30,7 @@ VS Code terminal on a Windows computer using Git Bash.
 4. [File permission basics](tutorials/04-file-permissions.md)
 5. [Processes](tutorials/05-processes.md)
 6. [Docker basics](tutorials/docker/README.md)
+7. [Git tutorials](tutorials/git/README.md)
 
 For accurate permission behavior in tutorial 4, use Ubuntu on WSL. Git Bash
 may not enforce Unix permissions the same way.
